@@ -1,7 +1,0 @@
-VERSION MANAGER INTEGRATION
-
-Root launcher/Launcher.ps1 selects a full build from Versions/<name>/ or Versions/<name>/Larp/. Root launcher/settings.ps1 binds the manager to the selected build's files. Do not copy it into a version. The original v1.1 settings.ps1 inside the version is required for its own launch.ps1.
-
-Typed F10-compatible controls are enabled for the known v1.1 helper (SHA-256 match) and launch contract. New or older schemas default to compatibility mode. For future schema support, adapt root Launcher.ps1, settings.ps1 and Main.xaml together. Keep the native build launch scripts intact.
-
-The bootstrap executable is unchanged and starts launcher/Launcher.ps1 beside it. Update the manager independently of Versions.
