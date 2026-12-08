@@ -1,14 +1,151 @@
-# Larping-Mafy-Launcher
-Custom made fork based on larp and jaxe tuned for RX 9070 XT.
+Larping Mafy v1.1.1 — RX 9070 XT Optimized
 
-1. Extract the archive into a new permanent folder. Start Larping Mafy Launcher.exe (or the .cmd for diagnostics).
-2. Put each complete extracted release into Versions/<unique version name>/. Both flat packages and packages with a Larp subfolder are recognized. Example:
-   Versions/Larping Mafy v1.0.1 - RX 9070 XT Optimized/Larp/bin/larp.exe
-   Versions/Larping Mafy v1.1 - RX 9070 XT Optimized/Larp/bin/larp.exe
-3. Use Rescan, select a release and choose its game installation folder. Press Play. Last selected release is remembered in selected-version.txt. The manager does not auto-download or update builds.
-4. Copy the complete existing build directories if you want to preserve their saves, cache, settings and game-dir.txt. Do not move only the executable. Settings, saves, shader caches and logs remain separate per version. If you want to migrate saves, back them up and copy them manually only after confirming compatibility. No automatic save sync or shader cache sharing.
-5. The supplied v1.1 release uses full typed settings and F10 reload. A release with an unknown settings helper is still playable and exposes the raw native INI editor; typed presets are disabled to avoid incompatible settings writes. F10 remains available in game. Each release has its own game folder setting. Old builds can retain their own limitations or bugs.
-6. The manager starts the selected release's bin/launch.ps1 with its own working directory. Switching and edits are blocked while a game is running. It never replaces a build's engine files. Keep the manager's launcher/ folder separate from any release's launcher/ folder. The latter may be required by that release.
-7. For future launcher updates replace only the root launcher/ folder and root Larping Mafy Launcher.exe/.cmd. Preserve Versions/ and selected-version.txt. The included PowerShell, XAML and C bootstrap source are editable. A compatible new build may retain the v1.1 settings helper; otherwise the manager uses compatibility mode. Do not copy the manager settings.ps1 into a release.
-8. For Steam Input, add the root manager exe to Steam, enable Steam Input and use the Gamepad template. Controller compatibility is dependent on the selected release.
-9. If a launch fails inspect that release's logs/manager-launch.err, manager-launch.log and play.log. Windows runtime testing is still needed. This manager adds no renderer, DLL, shader or engine changes.
+An AMD-focused LARP build designed for smoother gameplay, improved frame pacing, and a more accessible user experience.
+
+Larping Mafy is a single-player project based on the LARP v1.2.3 AMD fork, featuring selected improvements inspired by Jaxe while preserving the original AMD rendering engine and shader compatibility.
+
+The project prioritizes stability, reduced stuttering during intensive gameplay, and ease of use through a custom standalone launcher.
+
+🚀 Performance & Optimization
+
+Specifically tuned for the AMD Radeon RX 9070 XT, Ryzen 5 9600X and 32 GB DDR5 RAM.
+
+Optimized shader compilation scheduling.
+
+Fixed streaming memory budget designed for 16 GB VRAM GPUs.
+
+Reduced pipeline compilation waits during gameplay.
+
+AMD-specific memory management optimizations.
+
+FSR upscaling and frame generation support.
+
+Existing FSR ghosting and disocclusion mitigations enabled.
+
+Reversible performance profiles for benchmarking.
+
+Original AMD rendering engine and shader compatibility preserved.
+
+🐒 Custom Launcher
+
+Larping Mafy introduces its own standalone launcher featuring a custom tropical-inspired interface.
+
+Integrated version manager.
+
+Automatic detection of builds inside the Versions folder.
+
+Independent configuration and cache management for each version.
+
+Graphics, rendering and input settings.
+
+Shared configuration with the in-game F10 menu.
+
+Game installation folder selection.
+
+Configurable shader compilation threads.
+
+Performance log analysis.
+
+Custom mascot, application icon and Milkyway typography.
+
+Editable launcher source code for future development.
+
+🎮 Quality of Life
+
+Controller-only and keyboard/mouse input modes.
+
+Steam Input compatibility through gamepad emulation.
+
+Native fullscreen borderless support.
+
+Game-window-level cursor handling.
+
+F3 performance overlay shortcut.
+
+Shift+2 screenshot shortcut.
+
+Adjustable upscaling quality.
+
+No multiplayer components.
+
+📦 Installation
+
+Download and extract the latest full release.
+
+Open Larping Mafy Launcher.exe.
+
+Select your game installation directory.
+
+Select your preferred build.
+
+Adjust your graphics and input settings.
+
+Press Play.
+
+Future versions can be installed by extracting them into the launcher's Versions directory.
+
+🖥️ Target Configuration
+
+Component
+
+Hardware
+
+GPU
+
+AMD Radeon RX 9070 XT — 16 GB
+
+CPU
+
+AMD Ryzen 5 9600X
+
+RAM
+
+32 GB DDR5
+
+Resolution
+
+2560 × 1440
+
+OS
+
+Windows 11
+
+Graphics API
+
+DirectX 12
+
+Other compatible AMD configurations may work but have not been extensively tested.
+
+⚠️ Known Limitations
+
+Occasional FSR frame generation ghosting may still occur.
+
+Steam Controller compatibility depends on Steam Input emulation.
+
+True uncapped framerate requires further engine development.
+
+AMD driver-related device removal crashes may still occur.
+
+Performance improvements may vary depending on hardware, drivers and shader cache state.
+
+🛠️ Development
+
+The launcher is developed using PowerShell, WPF/XAML, C# and a native C bootstrap executable.
+
+The project separates launcher development from engine development, allowing interface updates and new builds to be distributed independently.
+
+Credits
+
+LarpCity — Original LARP project.
+
+SousaTrashBin — AMD engine fork and AMD-specific improvements.
+
+Jaxe / Eikkapine — Inspiration for performance tuning and quality-of-life improvements.
+
+AMD — FidelityFX Super Resolution and frame generation technologies.
+
+Larping Mafy is an independent community project and is not affiliated with Rockstar Games, Take-Two Interactive or AMD.
+
+Game files are not included. Users must provide their own legitimately acquired game files.
+
+Stability first. Performance second. Monkey always.
