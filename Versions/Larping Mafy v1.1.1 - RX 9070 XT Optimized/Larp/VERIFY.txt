@@ -1,0 +1,4 @@
+Original engine / shader / DLL files verified identical: 258
+Native launcher EXE: PE32+ x64 GUI; icon embedded.
+WPF XAML XML parsed and named controls checked.
+No Windows/PowerShell/WPF runtime or game benchmark performed.

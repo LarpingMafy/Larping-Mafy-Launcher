@@ -1,0 +1,23 @@
+Larping Mafy v1.1.1 - launcher integration notes
+
+The WPF launcher uses Windows PowerShell 5.1 and .NET/WPF; no browser runtime, service or internet
+connection required. Larping Mafy Launcher.exe is a small native bootstrap that starts launcher/Launcher.ps1.
+The .cmd file runs the same script and exposes errors in a console. No administrative privileges.
+
+For a compatible future Larp build, copy Larping Mafy Launcher.exe, Larping Mafy.cmd and launcher/.
+Inspect and merge bin/launch.ps1 changes into that build's own launch script, rather than replacing
+its executable or shaders. In particular:
+- Source launcher/settings.ps1, run Initialize-MafySettings once, and use Get-MafyOptions.
+- Point the native runtime at the same data/ and cache/ folders; use native INI files for graphics.
+- Do not set LARP_RESOLUTION, LARP_FRAME_RATE, LARP_UPSCALER_SCALE or LARP_MATCH_MONITOR by default.
+- Keep startup-only tuning separate, and read native F10 saved values when possible.
+- Start the game, optionally run WindowTools.Watch, wait and merge stdout/stderr logs.
+- Compare supported keys, choices and paths against the new engine. Do not assume compatibility.
+- Preserve user saves, game-dir.txt, settings and shader cache if the engine's cache ABI permits it.
+- New UI controls must use existing native settings or explicit launcher-only settings.
+The game executable is not patched. A true in-engine F3 redesign and F10 HUD scale integration
+require source changes in the target fork, not a launcher update.
+
+Build the Windows bootstrap with a Windows C compiler targeting x64 (no CRT; link kernel32/user32,
+GUI subsystem, entry=entry) and embed assets/monkey.ico as icon resource. Source is bootstrap.c.
+The GUI works via Larping Mafy.cmd without compiling anything.

@@ -1,0 +1,9 @@
+﻿larp v1.2.3-amd-full [AMD]
+Source: https://github.com/SousaTrashBin/larp/tree/v1.2.3-amd-full (commit c6ffd7b)
+bin\larp.exe SHA-256: 02C6ACFDEBE3EE5E4F344732A3F4DDD12D2B9B307BBAEDCD2A7FC47A801A8956
+Launcher: series-x.cmd -> bin\launch.ps1 (includes LARP_ANTILAG2=1, LARP_FEED_DIRECT=1, LARP_WORLD_MENU=1, LARP_MIP_BIAS=auto-soft, LARP_BUFFER_AHEAD=1, cnf-extras)
+Prewarm: bin\prewarm.ps1
+
+Larping Mafy v1.1.1 - RX 9070 XT Optimized
+Original executable and rendering assets preserved from supplied v1.0.1.
+Launcher integration only; Windows runtime testing pending.

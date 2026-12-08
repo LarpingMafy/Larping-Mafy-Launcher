@@ -1,0 +1,112 @@
+SHA-256 of files copied unchanged from full release:
+0c7a2bde9701ade17707f1fb5eb511cd60e8c1791860721bb93ac72f9dcb4ece  Larping Mafy.cmd
+2f494ae510ccd6a20ecb7ed72a76f24db6beefff6527873164f3acae4ff65859  README.txt
+74a066dc32eb1660128fa47b06b426ab9ffc70d003dbd44a5b51395d5e97a46d  launcher/Launcher.ps1
+8d3087dbf3b7dd18c9ab07674cafa6c467d8b3f8a2f6ed83dab71827b53f6177  launcher/WindowTools.cs
+574aa4f64b5d1020db3570794867c412c51916a5bef2dc064cf9facd2425b741  launcher/bootstrap.c
+7d1e29d9208d3a7e07e368cbd73ee5bee46ff9a66c447a4d09b3126d0ef43eb7  launcher/settings.ps1
+d44be62d02c82c2bab23b77fb531806d1c7d1be6ece10f1978d7d2b1785785ab  launcher/INTEGRATION.txt
+912cb82f100f889952b4e7b4453d9cce158f1298ecc423698753270d0f1277ea  launcher/Main.xaml
+8ac87650938a22d656aa923a39eee73d5cc5dc8a6ccee0bb40c70668ddaaf501  Versions/README - add builds here.txt
+267866922a9a1f4d3586f6356d971529d6ed352536dc001c1ad3fae41f7a8553  launcher/assets/monkey.ico
+91438f23447953e8bcc39c51721782e6afecf6e601ccfbdfce941d288fd1d61a  launcher/assets/monkey.png
+069a5195468dc99a2f46630e790cceb321b78cbe123a7332d5dbe1b1dccc7ebe  launcher/assets/title-hero.png
+28f098cb1757f51f967f4577847a2dd568c03696283d7b69acb79134ee8466e0  launcher/assets/sunset.png
+2c177d6cc75018b83239278704286b91f0e1bb38711224d7164afc4abfbc3162  launcher/assets/title-sidebar.png
+267866922a9a1f4d3586f6356d971529d6ed352536dc001c1ad3fae41f7a8553  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/assets/monkey.ico
+91438f23447953e8bcc39c51721782e6afecf6e601ccfbdfce941d288fd1d61a  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/assets/monkey.png
+28f098cb1757f51f967f4577847a2dd568c03696283d7b69acb79134ee8466e0  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/assets/sunset.png
+0057d97f0ea94b82de8f9cb876d43651fcffaf91d3555e1ac36b7738e2210d4a  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/Launcher.ps1
+8d3087dbf3b7dd18c9ab07674cafa6c467d8b3f8a2f6ed83dab71827b53f6177  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/WindowTools.cs
+574aa4f64b5d1020db3570794867c412c51916a5bef2dc064cf9facd2425b741  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/bootstrap.c
+955eddbd78ecc4d8625b1944d3139e40b1fad93c0299554ca9fe529721172c6c  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/settings.ps1
+7971b0b16fc5827ec3dabf0331cb369e98a598c9d6826351bb24834fd062c959  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/INTEGRATION.txt
+4e0de2e022bb4964535c3bb75d9fecdfb8bc634482c86d60edbe637f0727b59d  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/launcher/Main.xaml
+ecad3058a1ccdf46be36d166c44ac4be1f8723ca783abe01302c409da416aaa4  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/configure.cmd
+0c7a2bde9701ade17707f1fb5eb511cd60e8c1791860721bb93ac72f9dcb4ece  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/Larping Mafy.cmd
+57617723f910e011eba98652829bc17e23253fce4e69a800bcd22895841fc27b  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/7ec122fc9eedf367.compute.views
+f3ad218639a6aad1a8110a4f27006ce13f083bad981818e0b0377a8d49ab2b23  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/306e8053bb5c7b83.compute.views
+501409ad5b1e97399fdf86c1b163e9cfd5fd8c057c6bcae949a1ae6108e5b6ee  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/d50c03da6d935d87.compute.views
+bcb0bcdc4b73fb4cfd9268c1a4de907394b922de990cf7bafa27958d8b8115fb  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/a74a0746279f960d.compute.views
+02ce8ca6372d63d428ff9e2c26f447514c62137041c8e04a74a7b89f24681280  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/96ccb14ef981fd85.compute.views
+1f85d50d059838331326db437973151d08f2c38c06f85f00938ef58c51c0970d  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/645f920002a6a43f.compute.views
+73129455323847d38a3d3d6e7b79b5e841417beaf42933924bacb4298f336391  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/07c93bfb77fecebb.compute.views
+db10a48d6a086b51257543c7d3d2da86e28c138125ab7ceb1859ca92b31fb7b6  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/559d9f0184e15fe3.compute.views
+d3d8acbaff7af277f5d0b1bae6ae85a88b1fa298cee556bc839ee96e7387ccc3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/534b3645dd344ab2.compute.views
+e0587003be55432308f06ff4043d1c93174446c5938a08c7932a9a1da9b3e260  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/381ef16494cc782d.compute.views
+c0ef0cc6c2cfc7f986b51f9eb8686889e66981e27eb6959a2fd0b0cc732f6488  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/ffd9788ba9fec033.compute.views
+3d6eeba8a1ab25a37a93877f12d2abe8bf2e5465a24ad2bb7d787597a8197656  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/51ada146938b49a2.compute.views
+8a89cb407d20fccec866b7b1df8ff997a4498619b8cf363cdcfa4e2e435b7c09  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/47c46db387f30d7e.compute.views
+38ea977e8549d83e71b7aabacd7689a621fb180e33ca112d311fd536112090b3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/3adb6fc86da11a5b.compute.views
+fc87b032423b103b21b45605e9016f95818075f9f88d8a8988c86debd7abd273  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/0f9382de73901605.compute.views
+d2a68657eb4e9b034a15b8ee5a6249cd0091ae5d1397d9613e65cc39f8b919e8  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/dbdbf36298727135.compute.interface
+9ced871622a18c9f3ea08c9330a322e39c6338052072515118bb25d2cbbc5022  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/f607780aa8e502d0.compute.views
+e015b0b586be0d04af7dc5b7ca47a604dda085d17eebb0e0d463b54efbbc4a77  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/8e5d070d8d4793ea.compute.views
+4b3bd30493f945082e3d939a41cbc48df9bb8498baca0d91b9f010b3fbe33645  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/f656e96a62bb116b.compute.views
+a6f86a0caa0f06a5f343daaf510f43aaa47d851f916d8b4c769691174ccdc96a  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/be59cd593738e557.compute.views
+090d63a6dcd101bfc55981abd0f462f12aa185a3f38498c21fdeae2e723f83c3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/caf96a3229145fa6.compute.views
+1d48092f7ddacfac7162f30d7f12e4801a52840c5072d732af0931e748c80908  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/002e93a6cc2aa355.compute.interface
+a1d61aee22cdf8252290c2ff1b55ef5fa7d313065f90048641194412848888f3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/9ac4b1d124bf5473.compute.views
+b21b165b9ca974373b70c08573c38ce8457925dccc9e2b7d36a4f23a2dbba610  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/afeea48bbb9913ad.compute.views
+ef51106a7e4d434224cbc6ca94d441c1a76a22c0bbd2acdf470e68788b80bc46  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/b58eb3ca6ee46427.compute.views
+7bb487730bb950575d38746ffb8f4e572831a30d0ed40f514c53f6cac51c47b3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/17829ac71aab4e8d.compute.views
+ef51106a7e4d434224cbc6ca94d441c1a76a22c0bbd2acdf470e68788b80bc46  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/3592426e3e9142d8.compute.views
+eafd915b372154891e8a8972b04dd6ad5ade03ee151a2ce4d497f86f660d15cb  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/b0f711280e298008.compute.views
+75620c505692974a7fe088f78f4034db307c7ccb823477555afd0804a35258d6  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/b1e1f8b58b12a8bb.compute.views
+6395f1a1c9fdeb8ee5bb9c76e8d90a10f74b9d63c0360a5978ed3a53b11d8c28  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/4e816e1ef600ddcf.compute.views
+c759c0fa0ba6fc056f8573176b3271844c9d38b0799d40627e921e394a871bda  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/41d9434155880e8a.compute.views
+3d6eeba8a1ab25a37a93877f12d2abe8bf2e5465a24ad2bb7d787597a8197656  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/0873f80dd84a3c5c.compute.views
+da9e937f22ae0d36e37f3c0269be7a1b117fc06308eb9a8ca7c96c852d722842  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/a1b20bc47e3c9597.compute.views
+a5b50ae1e3c75ac7b9b39d26b3af426399300f4b3cb539b5d2d0cfc5dda9de51  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/9ad3577822ed8af2.compute.views
+5312edea3305fcc21165bee3dec7f9f8ace21897573f022766e16e78ec945c15  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/0e64f14fae060d04.compute.views
+2a0ecaa86cd4df8c4137b1324b4a79e250f4e1b2e5676fff6e16de41ccbbac05  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/221925bf9ed4e06e.compute.views
+7126f85a9f064e7dccc50e3bb2ebbce23331ecee544da7cb6b2c5ff1f0e739bb  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/002e93a6cc2aa355.compute.views
+35c0ff6f8ec48a7eb8fa82281441a835a5da5e3095049ff4802b1bd0411a3c0f  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/e8c962358d862e3f.compute.views
+39b1371c4493b018e14ecbbd2ff75e078da5656bcf1cf88e771899b534ea5d15  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/3d121c93c7f9a057.compute.views
+1236a3850212853a9c51654088a3550a3f39490739e5000df7650e454bab15d0  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/926c46bab3b86bd6.compute.interface
+bffc79f1ff487e6dc688aed8c5eec8148b18389bd6a3385b14e075730956fb8a  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/08e50a381bf0a55d.compute.views
+88de9a33971c12d67111e4393dc358d1195a679b488dc97f37f0bbd1c95dbfc3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/c2d3fdeffa839418.compute.views
+26b560e741df596114dc81cf5b8374f3226443172b716a143579ac6824868618  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/f76abe011ea678b3.compute.views
+bcb0bcdc4b73fb4cfd9268c1a4de907394b922de990cf7bafa27958d8b8115fb  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/aeb93e0888250bd3.compute.views
+b53ca1d46d93935af99bc2546eb26e808c3d7d531e00f7fda4f7da682762cdfb  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/0fa0a1fcb90a8d21.compute.views
+46791609a63699e676c3c0321528cfdd95d622ed2a736a83b06aac08afa58bde  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/ca91c1392fd098a4.compute.views
+877c95c95cdf63b96a6f7a9369f70e439598fe886a46930c163bd4e344c05c1c  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/02737aba304c298a.compute.views
+c30c2ad58a1892e8745c9b3f8c02b47004a3c4ed7c2d766a2a948559c3a151b7  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/e9c39e7efe3c508d.compute.views
+7d23429092f44a34548ea7896c60b10db63a38acf41884b1f19c1b79c105e2cf  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/36f04a4ed0ad1d9b.compute.views
+5427b56c951ebe9845073ddd634de502a206257fed4aefb63c590e8769adab5b  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/881646f629ed5b13.compute.views
+9149dad9066035885aa97213f3d0e42ce5d48ee798a0b89686e8ae928f9842b6  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/96ccb14ef981fd85.compute.interface
+d81c1849900a9777cb9f8caebf042117d74818e1e19153d63e834d98acc1ca68  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/813783478ebb80e6.compute.views
+b89462b632de3dfdbd2ce1eaf51ec9c988575c5ef64745a1d6b38cfdbbcecb87  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/a41f0b553a07e79d.compute.views
+1565712af5fdb73179514b98d63cd0c099867ed5b3f7ba0074bb244fef00bc7f  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/f22a76fcb967ee59.compute.views
+6c1730e02e084751a8e948605ee01fc74906234b8651b189ded108857b2e9f09  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/0e64f14fae060d04.compute.interface
+9294c3485e21560c4508dea3087131c787e67404b244c06a5b22f47a2e2c266e  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/9701445db7a7e2f9.compute.views
+2f3cfc3457fca89e447a4d5699b0f5c7e7948cc7f3088dea93697047c05056fd  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/1250dc0656b3c091.compute.views
+d978574555e3679ccebc4ad9a757836aa928804ee483191085be7b8ec2065361  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/a96bb7e19625fc8d.compute.views
+a7ba78180833b496085a59299d7b3cc6f94ac833f6e0676cba60761ab9b0f0a4  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/c44697c4f620d86e.compute.views
+f1903fdc38e9a6facfbe02204bc8f6924651508acbf4b20beeb786a6a24b726e  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/5f13c9550dc4ab39.compute.views
+e16d4b6d9b6f933e4adc3e728f59c208b6e1a345410972dd846021292d2ca3c5  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/43ce3255529b200a.compute.views
+a7ba78180833b496085a59299d7b3cc6f94ac833f6e0676cba60761ab9b0f0a4  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/be1e7049f0bd75d0.compute.views
+e45bc155913b06ad959604772748922894ed611a430f1bec46feeef4ca81eccf  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/22f3f0f74693bff9.compute.views
+682e4e34d150c0028d266860a2f601e2c487b8598e93676371ccc8ec6546fd96  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/693d1d787d4a22eb.compute.views
+ac1d543e36c1e554482959087b2e367f8136394d2b7c2c1e0b35d5b323d24ad7  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/6d7fe7745ab9c6d8.compute.views
+e25e31d21f0e1432138beb36c2fafd4605bbf469c2bfb2d85e0fae2eb1c5e25d  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/fb515ca95d694c18.compute.views
+f075e8bae00fd0f80d636bb15bf5c68c0ea430870de2efdfc5ce2fcf6fff67c3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/07c93bfb77fecebb.compute.interface
+d913c2d182243a86697638bccffd4e40758be4360444768a9152bdd06361fd06  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/32ed072b9f845048.compute.views
+1236a3850212853a9c51654088a3550a3f39490739e5000df7650e454bab15d0  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/6871d6e4b3ac9a10.compute.interface
+fca72df707d143ab68051297672ab981236d9b47b4ecd957cb1e6ed585835d76  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/d5f6125b52723fc9.compute.views
+8fc2be7d727c1305401f3636e2af3d63c8bbddba60f74ee2bd6022b780596d08  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/shader-replace/dbdbf36298727135.compute.views
+f9a431362366a4fbcc6649e1e8b383053c51120ca74f0c7635573e7c1d37944e  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/launch.original.ps1.bak
+fba219386ed38562ee40ed4d192e349da2be163762f44dc058ae30046464e61e  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/prewarm.ps1
+d717da29d89cf7f7e65e6331b9885afe6e51d192eee7a703720d54a6f5492dce  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/launch.ps1
+f6dfd1616e38cc30b5a5cd5be6fbc6dfd9abc55f43c2440d4e7692afe526b9b6  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/configure.ps1
+ea05ac2ba29a818c674db3a5b305d2d8b35fa8a830f9642db690bc15d5e77cf9  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/bin/launch.v1.0.1.ps1.bak
+b199cd92877641ebde60bf8354a34eab92a6441e5568d0c304d25c3cd13abd84  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/restore-cursor.cmd
+1299d163ddf0e48aca9761d0737327a0829157ed2cc7270426c5aafd624237a4  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/series-x.cmd
+d5e02463d2d04075f0577486b826989313e71ed5b734eb75ef4deb2d9313c884  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/VERIFY.txt
+a69c914f81ef3af5e2de009b95ea174fcf4b433705bc88526bb9b2e67073a0f3  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/BUILD.txt
+75a917856120978a2b52f75fbd75f319105370ff9ebba93705a8d917b9930491  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/controls.example.ini
+0ea0ad2f3954a81ee1ee132f94f04baff0daf7f3c793dc9b6ded459c32819b81  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/README.txt
+3ad877b0d0c4453c53b88ec6d41c74722567dc75c5bf7c8d7e5498e115a18618  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/series-s.cmd
+0e9c7550b5cb6ee9e85d7514e3c75282d186f29eedec863de87cf7a359aa34ed  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/options.ini
+f6ac80f05ed303c6eaffbf2a9ccd5528ffd299e0574471c25c1abc5bcdd1ca5a  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/restore-cursor.ps1
+9e89ef652d31fb848dff55a5a07b28d2759fc657ea837dee6c9d4fff9122f6f5  Versions/Larping Mafy v1.1.1 - RX 9070 XT Optimized/Larp/README-RX9070XT.txt
