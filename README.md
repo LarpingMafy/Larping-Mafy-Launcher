@@ -61,7 +61,7 @@ Future versions can be installed by extracting them into the launcher's `Version
 |---|---|
 | GPU | AMD Radeon RX 9070 XT — 16 GB |
 | CPU | AMD Ryzen 5 9600X |
-| RAM | 32 GB DDR5 |
+| RAM | 32 GB DDR5 (but surely works on 16gb, ram IG is only around 9,5 to 10GB) |
 | Resolution | 2560 × 1440 |
 | OS | Windows 11 |
 | Graphics API | DirectX 12 |
